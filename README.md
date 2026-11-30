@@ -100,7 +100,7 @@ Windows 10 or 11, 64-bit. Processor and motherboard temperatures need the small 
 4. Di que **Sí** cuando Windows pida permiso de administrador.
 5. La app muestra un **código de PC**. Envíalo a quien te dio Temp Monitor; te devolverá una **clave**. Pégala y pulsa **Activar**.
 
-### ¿Qué cambi
+### ¿Qué cambió?
 
 <!-- changes:es -->
 ### v2.6.1 - 2026-11-30
