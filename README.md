@@ -24,6 +24,26 @@
 
 ---
 
+## What changed
+
+<!-- changes:en -->
+### v2.6.1 - 2026-11-30
+
+**Added**
+
+- Send button in Feedback: your idea or problem reaches the author directly, sealed so only the author can read it.
+
+### v2.6.0 - 2026-11-30
+
+**Added**
+
+- First release: temperatures with plain-language advice, drive health, plug-in drive checks, disk space and history.
+- FPS of the game in front, on the dashboard and the overlay.
+- Overlay you can customise, Lite mode, English and Spanish.
+<!-- /changes:en -->
+
+Older versions: [all releases](https://github.com/xvKvx/temp-monitor/releases).
+
 ## What it does
 
 | | |
@@ -79,6 +99,24 @@ Windows 10 or 11, 64-bit. Processor and motherboard temperatures need the small 
 3. Si Windows muestra el cuadro azul **"Windows protegió su PC"**, haz clic en **Más información** y luego en **Ejecutar de todas formas**.
 4. Di que **Sí** cuando Windows pida permiso de administrador.
 5. La app muestra un **código de PC**. Envíalo a quien te dio Temp Monitor; te devolverá una **clave**. Pégala y pulsa **Activar**.
+
+### ¿Qué cambi
+
+<!-- changes:es -->
+### v2.6.1 - 2026-11-30
+
+**Añadido**
+
+- Botón Enviar en Sugerencias: tu idea o problema llega directamente al autor, sellado para que solo el autor pueda leerlo.
+
+### v2.6.0 - 2026-11-30
+
+**Añadido**
+
+- Primera versión: temperaturas con consejos claros, salud de discos, revisión de unidades conectadas, espacio en disco e historial.
+- FPS del juego que está al frente, en el panel y en la superposición.
+- Superposición personalizable, modo Lite, inglés y español.
+<!-- /changes:es -->
 
 ---
 
