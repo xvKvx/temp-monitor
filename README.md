@@ -37,6 +37,7 @@
 | **Space** | Shows which folders fill a drive. |
 | **History** | Temperature charts for up to 7 days. |
 | **Lite mode** | Just temperatures, FPS and the busiest programs, using very little. |
+| **Feedback** | A button to send the author an idea or a problem, straight from the app. |
 | **English and Spanish** | Switch in Settings. |
 
 <p align="center">
@@ -59,7 +60,7 @@ The app looks for a new version by itself and shows a banner. Every update is ch
 
 ## Privacy
 
-Temp Monitor sends nothing about you or your PC anywhere. It contacts the internet only to look for updates and, if you press that button, to download the sensor driver.
+Temp Monitor sends nothing about you or your PC anywhere. It contacts the internet only to look for updates, to download the sensor driver if you press that button, and to deliver your note when you press **Send** in Feedback. A note is sealed so that only the author can read it.
 
 ## Requirements
 
