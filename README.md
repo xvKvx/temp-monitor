@@ -27,6 +27,26 @@
 ## What changed
 
 <!-- changes:en -->
+### v2.7.5 - 2026-12-01
+
+**Added**
+
+- Each warning now gives several tips, plus a link to search the web for the problem.
+
+**Improved**
+
+- Clearer, simpler wording throughout the app, in English and Spanish.
+- Sudden power losses on a drive only raise a warning when the count goes up.
+- In Lite mode, animations and background art are shown greyed out, with a note on how to turn them on.
+- The motherboard sensor now shows as "Motherboard".
+- Updates and key changes now arrive within minutes.
+
+**Fixed**
+
+- Dates on the Checkup page follow the app's language.
+- Extra spaces after some drive names.
+- Some error messages appeared in English with the app in Spanish.
+
 ### v2.7.1 - 2026-11-30
 
 **Fixed**
@@ -138,7 +158,7 @@ Windows 10 or 11, 64-bit. Processor and motherboard temperatures need the small 
 
 ## Español
 
-**Temp Monitor** muestra la temperatura de cada componente de tu PC, te explica por qué algo se calienta y qué hacer, revisa la salud de tus discos, revisa las unidades que conectas, y muestra los FPS y una superposición siempre visible junto a tu juego.
+**Temp Monitor** muestra la temperatura de cada componente de tu PC, te explica por qué algo se calienta y qué hacer, revisa la salud de tus discos, revisa las unidades que conectas, y muestra los FPS y un overlay siempre visible junto a tu juego.
 
 **Se comparte de forma privada:** cualquiera puede descargarlo, pero solo funciona con una clave del autor.
 
@@ -153,6 +173,26 @@ Windows 10 or 11, 64-bit. Processor and motherboard temperatures need the small 
 ### ¿Qué cambió?
 
 <!-- changes:es -->
+### v2.7.5 - 2026-12-01
+
+**Añadido**
+
+- Cada aviso trae ahora varios consejos y un enlace para buscar el problema en la web.
+
+**Mejorado**
+
+- Textos más claros y sencillos en toda la app, en inglés y español.
+- Los apagados de golpe de un disco solo avisan cuando el número sube.
+- En el modo Lite, las animaciones y el arte de fondo se muestran en gris, con una nota para activarlos.
+- El sensor de la placa base ahora aparece como «Placa base».
+- Las actualizaciones y los cambios de clave llegan ahora en pocos minutos.
+
+**Arreglado**
+
+- Las fechas de la página Revisión siguen el idioma de la app.
+- Espacios de más tras el nombre de algunos discos.
+- Algunos mensajes de error salían en inglés con la app en español.
+
 ### v2.7.1 - 2026-11-30
 
 **Arreglado**
@@ -169,8 +209,8 @@ Windows 10 or 11, 64-bit. Processor and motherboard temperatures need the small 
 - Velocidad de los ventiladores en el panel, con iconos animados.
 - Informes de partida: la fluidez de cada juego y cuánto se calentó el PC.
 - Detección de tirones junto a los FPS.
-- Atajos de teclado personalizables para la superposición, incluso en juegos.
-- Ajustes rápidos de la superposición desde la barra de título.
+- Atajos de teclado personalizables para el overlay, incluso en juegos.
+- Ajustes rápidos del overlay desde la barra de título.
 - Nivel de batería y tiempo restante en portátiles.
 - Un resumen del PC en un clic para compartir al pedir ayuda.
 - Informes de errores opcionales.
@@ -204,7 +244,7 @@ Windows 10 or 11, 64-bit. Processor and motherboard temperatures need the small 
 
 - Primera versión: temperaturas con consejos claros, salud de los discos, revisión de unidades USB, espacio en disco e historial.
 - Cuadros por segundo (FPS) del juego que estás jugando.
-- Superposición siempre visible, modo Lite, e inglés y español.
+- Overlay siempre visible, modo Lite e inglés y español.
 <!-- /changes:es -->
 
 ---
