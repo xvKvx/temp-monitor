@@ -27,51 +27,58 @@
 ## What changed
 
 <!-- changes:en -->
+### v2.7.1 - 2026-11-30
+
+**Fixed**
+
+- Update notices are now short and clear.
+- A progress bar shows while the sensor driver installs.
+- Cooling tips are tailored to laptops.
+- Fewer unnecessary heat warnings for drives.
+
 ### v2.7.0 - 2026-11-30
 
 **Added**
 
-- See how fast your fans spin, with fan icons that turn.
-- After each game, a short report: how smoothly it ran and how hot things got.
-- Besides FPS, you can now see stutters while you play.
-- Keyboard shortcuts you choose, even inside a game, to show, hide or lock the small window that sits on top of your game.
-- Point at OVERLAY at the top for quick settings of that small window.
-- Laptops: battery level and time left.
-- One button copies a summary of your PC, handy when you ask someone for help.
-- If the app ever crashes, it offers to send the details so it can be fixed.
-- A reminder a week before your key runs out, with a button to ask for a new one. A renewed key arrives by itself.
-- New background art to choose from, or your own picture.
-- Move the dashboard cards where you like by dragging them, and hide the ones you don't need.
-- Game mode: the app keeps still while you play, so your graphics card works only for the game.
-- Bigger text, and 8 new colour themes (5 of them light).
-- Pick the app's icon from 12 designs.
-- If an update ever gives trouble, you can go back to the version before. A bad update can also be taken back for everyone.
-- This list shows up after each update. You can turn it off.
+- Fan speeds on the dashboard, with animated fan icons.
+- Game reports: how smoothly each game ran and how hot your PC got.
+- Stutter detection alongside FPS.
+- Custom keyboard shortcuts for the overlay, even in games.
+- Quick overlay settings from the title bar.
+- Battery level and time remaining on laptops.
+- A one-click PC summary to share when asking for help.
+- Optional crash reports.
+- Key expiry reminders, one-click renewal requests and automatic key renewal.
+- Arrange the dashboard by dragging cards, or hide the ones you don't need.
+- Game mode: animations pause while you play.
+- Personalization: 8 new themes, 12 app icons, new backgrounds and larger text sizes.
+- Roll back to the previous version if an update causes problems.
+- Release notes after each update, which you can turn off.
 
 **Improved**
 
-- Safer: on first start the app moves into Program Files, where other programs can't tamper with it, and adds itself to the Start menu. You can remove it from Settings.
-- Smoother, cleaner look, and the smaller windows now match the main one.
+- Temp Monitor now installs to Program Files and appears in the Start menu. You can remove it from Settings.
+- Smoother visuals and a consistent style across all windows.
 
 **Fixed**
 
-- The 24-hour and 7-day history is easy to read again.
-- Uses about half as much graphics power with all animations on.
-- Temperatures no longer stop updating when Windows is slow.
+- The 24-hour and 7-day history is easier to read.
+- Lower graphics usage with animations on.
+- Temperatures keep updating even when Windows is busy.
 
 ### v2.6.1 - 2026-11-30
 
 **Added**
 
-- A Send button for ideas and problems: they reach the author directly and privately.
+- Send ideas and problem reports straight from the app.
 
 ### v2.6.0 - 2026-11-30
 
 **Added**
 
-- First release: your PC's temperatures explained in plain words, drive health, checks for plugged-in drives, disk space and history.
-- See your game's frame rate (FPS).
-- A small window that stays on top of your game, a lighter Lite mode, and English and Spanish.
+- First release: temperatures with plain-language advice, drive health, USB drive checks, disk space and history.
+- Frame rate (FPS) of the game you're playing.
+- Always-on-top overlay, Lite mode, and English and Spanish.
 <!-- /changes:en -->
 
 Older versions: [all releases](https://github.com/xvKvx/temp-monitor/releases).
@@ -106,7 +113,7 @@ Older versions: [all releases](https://github.com/xvKvx/temp-monitor/releases).
 ## How to get started
 
 1. **Download** `TempMonitor-x.y.z.zip` from the [latest release](https://github.com/xvKvx/temp-monitor/releases/latest).
-2. **Unzip** it anywhere and double-click `TempMonitor.exe`. The first time, it copies itself into Program Files (where other programs cannot change it) and adds **Temp Monitor** to the Start menu; after that you can delete the unzipped folder.
+2. **Unzip** it anywhere and double-click `TempMonitor.exe`. The first time, it installs itself and adds **Temp Monitor** to the Start menu; after that you can delete the unzipped folder.
 3. Windows may show a blue **"Windows protected your PC"** box, as it does for any small program. Click **More info**, then **Run anyway**.
 4. Say **Yes** when Windows asks for administrator permission (reading temperature sensors needs it).
 5. The app shows a **PC code**. Send it to the person who gave you Temp Monitor; they send back a **key**. Paste it and press **Activate**.
@@ -116,6 +123,8 @@ The key works on that PC only. The PC code is a scrambled fingerprint of the mot
 ## Updates
 
 The app looks for a new version by itself and shows a banner. Every update is checked against a digital signature before it is installed, so only genuine versions from the author are accepted.
+
+**Always use the latest version.** Older versions no longer get fixes. If you have one, install the update from the banner or download the latest version above.
 
 ## Privacy
 
@@ -134,59 +143,68 @@ Windows 10 or 11, 64-bit. Processor and motherboard temperatures need the small 
 **Se comparte de forma privada:** cualquiera puede descargarlo, pero solo funciona con una clave del autor.
 
 1. **Descarga** `TempMonitor-x.y.z.zip` desde la [última versión](https://github.com/xvKvx/temp-monitor/releases/latest).
-2. **Descomprímelo** donde quieras y haz doble clic en `TempMonitor.exe`. La primera vez se copia en Archivos de programa (donde otros programas no pueden cambiarlo) y añade **Temp Monitor** al menú Inicio; después puedes borrar la carpeta descomprimida.
+2. **Descomprímelo** donde quieras y haz doble clic en `TempMonitor.exe`. La primera vez se instala y añade **Temp Monitor** al menú Inicio; después puedes borrar la carpeta descomprimida.
 3. Si Windows muestra el cuadro azul **"Windows protegió su PC"**, haz clic en **Más información** y luego en **Ejecutar de todas formas**.
 4. Di que **Sí** cuando Windows pida permiso de administrador.
 5. La app muestra un **código de PC**. Envíalo a quien te dio Temp Monitor; te devolverá una **clave**. Pégala y pulsa **Activar**.
 
+**Usa siempre la última versión.** Las versiones anteriores ya no reciben correcciones. Si tienes una, instala la actualización desde el aviso o descarga la última versión arriba.
+
 ### ¿Qué cambió?
 
 <!-- changes:es -->
+### v2.7.1 - 2026-11-30
+
+**Arreglado**
+
+- Los avisos de actualización ahora son breves y claros.
+- Una barra de progreso acompaña la instalación del controlador de sensores.
+- Los consejos de refrigeración se adaptan a los portátiles.
+- Menos avisos de calor innecesarios en los discos.
+
 ### v2.7.0 - 2026-11-30
 
 **Añadido**
 
-- Mira lo rápido que giran tus ventiladores, con iconos que dan vueltas.
-- Después de cada partida, un pequeño informe: lo fluida que fue y cuánto se calentó todo.
-- Además de los FPS, ahora ves los tirones mientras juegas.
-- Atajos de teclado que eliges tú, incluso dentro de un juego, para mostrar, ocultar o bloquear la ventanita que queda encima de tu juego.
-- Pasa el ratón por SUPERPOSICIÓN arriba para ajustar rápido esa ventanita.
-- Portátiles: nivel de batería y tiempo que queda.
-- Un botón copia un resumen de tu PC, útil cuando pides ayuda a alguien.
-- Si la app falla alguna vez, ofrece enviar los detalles para que se pueda arreglar.
-- Un aviso una semana antes de que caduque tu clave, con un botón para pedir otra. La clave renovada llega sola.
-- Nuevos fondos para elegir, o tu propia imagen.
-- Coloca las tarjetas del panel donde quieras arrastrándolas, y oculta las que no necesites.
-- Modo juego: la app se queda quieta mientras juegas, para que la tarjeta gráfica trabaje solo para el juego.
-- Texto más grande, y 8 temas de color nuevos (5 de ellos claros).
-- Elige el icono de la app entre 12 diseños.
-- Si una actualización da problemas, puedes volver a la versión anterior. Una actualización mala también se puede retirar para todos.
-- Esta lista aparece después de cada actualización. Puedes desactivarla.
+- Velocidad de los ventiladores en el panel, con iconos animados.
+- Informes de partida: la fluidez de cada juego y cuánto se calentó el PC.
+- Detección de tirones junto a los FPS.
+- Atajos de teclado personalizables para la superposición, incluso en juegos.
+- Ajustes rápidos de la superposición desde la barra de título.
+- Nivel de batería y tiempo restante en portátiles.
+- Un resumen del PC en un clic para compartir al pedir ayuda.
+- Informes de errores opcionales.
+- Aviso antes de que caduque la clave, solicitud de renovación en un clic y renovación automática.
+- Organiza el panel arrastrando tarjetas u oculta las que no necesites.
+- Modo juego: las animaciones se detienen mientras juegas.
+- Personalización: 8 temas nuevos, 12 iconos, nuevos fondos y tamaños de texto más grandes.
+- Vuelve a la versión anterior si una actualización da problemas.
+- Notas de versión tras cada actualización, que puedes desactivar.
 
 **Mejorado**
 
-- Más seguro: la primera vez la app se mueve a Archivos de programa, donde otros programas no pueden manipularla, y se añade al menú Inicio. Puedes quitarla desde Ajustes.
-- Aspecto más suave y limpio, y las ventanas pequeñas ahora combinan con la principal.
+- Temp Monitor ahora se instala en Archivos de programa y aparece en el menú Inicio. Puedes quitarlo desde Ajustes.
+- Gráficos más suaves y un estilo coherente en todas las ventanas.
 
 **Arreglado**
 
-- El historial de 24 horas y 7 días vuelve a leerse fácil.
-- Usa más o menos la mitad de potencia gráfica con todas las animaciones activadas.
-- Las temperaturas ya no dejan de actualizarse cuando Windows va lento.
+- El historial de 24 horas y 7 días es más fácil de leer.
+- Menor uso de la tarjeta gráfica con las animaciones activadas.
+- Las temperaturas siguen actualizándose aunque Windows esté ocupado.
 
 ### v2.6.1 - 2026-11-30
 
 **Añadido**
 
-- Un botón Enviar para ideas y problemas: llegan directamente y en privado al autor.
+- Envía ideas e informes de problemas directamente desde la app.
 
 ### v2.6.0 - 2026-11-30
 
 **Añadido**
 
-- Primera versión: las temperaturas de tu PC explicadas con palabras sencillas, salud de los discos, revisión de discos conectados, espacio en disco e historial.
-- Mira los cuadros por segundo (FPS) de tu juego.
-- Una ventanita que se queda encima de tu juego, un modo Lite más ligero, e inglés y español.
+- Primera versión: temperaturas con consejos claros, salud de los discos, revisión de unidades USB, espacio en disco e historial.
+- Cuadros por segundo (FPS) del juego que estás jugando.
+- Superposición siempre visible, modo Lite, e inglés y español.
 <!-- /changes:es -->
 
 ---
