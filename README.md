@@ -27,6 +27,38 @@
 ## What changed
 
 <!-- changes:en -->
+### v2.8.0 - 2026-12-01
+
+**Added**
+
+- Name your fans with a click, and mark your liquid cooler's pump: you are warned at once if it stops.
+- Each fan shows how hard it is driven (its power %), and the Checkup flags a fan at full power that barely turns.
+- Processor power use in watts.
+- This PC page: motherboard and BIOS, processor, memory per slot, graphics driver, drives and power plan, with a note when something is worth updating.
+- The Checkup now tells you when your memory runs slower than it can (XMP), when Windows is on Power saver (with a button to fix it), and about sudden shutdowns, blue screens, hardware errors and programs that keep crashing.
+- History chart: hide or show each part, point at a line to see its temperature, the time and the program you were using, zoom with the mouse wheel and drag to go back in time.
+- Point at a program in Busiest programs to see what it is and who signed it, scan it with Microsoft Defender or look it up on the web.
+- Overall health on the This PC page: one score out of 100 and what to look at first.
+- Game and program reports can each be switched off, a program can stop being recorded (and come back from Settings), and reports can be deleted.
+- The memory card lists each memory stick: slot, model, size and speed.
+- New PlaySpace background and SpaceTwo theme. There may be a surprise for whoever looks closely.
+
+**Improved**
+
+- Game reports are only for games: chat apps and browsers no longer count, and programs such as Blender have their own list. Move any report with one click.
+- Closing the window keeps Temp Monitor recording in the tray, so the 7-day history fills up. You can turn this off in Settings.
+- Going back to an earlier version is no longer done from the app: if an update causes problems, it is withdrawn and your PC returns to the previous version by itself within minutes.
+- Graphics card fans show from the start, marked "stopped while cool" until they spin up.
+- New look for the Light burst background: a sunrise of light over a planet's edge, no longer a copy of Full art.
+- Temp Monitor recognises itself in the program card: unsigned, but the official app.
+- Stronger protection for the app's own files, the drive speed and capacity tests, and Start with Windows.
+
+**Fixed**
+
+- Animations no longer pause because a chat app or browser was the last program in front.
+- A damaged settings file no longer stops the app from starting.
+- The history chart no longer breaks into blocks when zoomed far out, and the pointer stays a normal arrow over it.
+
 ### v2.7.5 - 2026-12-01
 
 **Added**
@@ -91,14 +123,6 @@
 **Added**
 
 - Send ideas and problem reports straight from the app.
-
-### v2.6.0 - 2026-11-30
-
-**Added**
-
-- First release: temperatures with plain-language advice, drive health, USB drive checks, disk space and history.
-- Frame rate (FPS) of the game you're playing.
-- Always-on-top overlay, Lite mode, and English and Spanish.
 <!-- /changes:en -->
 
 Older versions: [all releases](https://github.com/xvKvx/temp-monitor/releases).
@@ -173,6 +197,38 @@ Windows 10 or 11, 64-bit. Processor and motherboard temperatures need the small 
 ### ¿Qué cambió?
 
 <!-- changes:es -->
+### v2.8.0 - 2026-12-01
+
+**Añadido**
+
+- Pon nombre a tus ventiladores con un clic y marca la bomba de tu refrigeración líquida: te avisa al instante si se para.
+- Cada ventilador muestra a qué potencia va, y la Revisión avisa si uno va al máximo pero apenas gira.
+- Consumo del procesador en vatios.
+- Página Este PC: placa base y BIOS, procesador, RAM por ranura, driver de la tarjeta gráfica, discos y plan de energía, con un aviso cuando vale la pena actualizar algo.
+- La Revisión ahora te dice si tu RAM va más lenta de lo que puede (XMP), si Windows está en Ahorro de energía (con un botón para cambiarlo) y si hubo apagados de golpe, pantallazos azules, errores de hardware o programas que se cierran solos.
+- Gráfica del historial: oculta o muestra cada componente, pasa el mouse por una línea para ver su temperatura, la hora y el programa que estabas usando, acerca con la rueda y arrastra para ir hacia atrás.
+- Pasa el mouse por un programa en Programas más ocupados para ver qué es y quién lo firma, analizarlo con Microsoft Defender o buscarlo en la web.
+- Salud general en la página Este PC: una nota sobre 100 y qué mirar primero.
+- Los informes de juegos y de programas se pueden desactivar por separado, un programa puede dejar de registrarse (y volver desde Ajustes) y los informes se pueden borrar.
+- La tarjeta de Memoria muestra cada módulo de RAM: ranura, modelo, tamaño y velocidad.
+- Nuevo fondo PlaySpace y tema SpaceTwo. Puede que haya una sorpresa para quien mire con atención.
+
+**Mejorado**
+
+- Los informes de partida son solo para juegos: las apps de chat y los navegadores ya no cuentan, y programas como Blender tienen su propia lista. Puedes mover cualquier informe con un clic.
+- Al cerrar la ventana, Temp Monitor sigue registrando desde la bandeja para que el historial de 7 días se llene. Puedes desactivarlo en Ajustes.
+- Ya no hace falta volver a una versión anterior desde la app: si una actualización da problemas, se retira y tu PC vuelve sola a la versión anterior en pocos minutos.
+- Los ventiladores de la tarjeta gráfica se ven desde el principio, como «parado en frío» hasta que empiezan a girar.
+- Nuevo aspecto para el fondo Estallido de luz: un amanecer de luz sobre el borde de un planeta, ya no es una copia de Arte completo.
+- Temp Monitor se reconoce en la tarjeta de programa: sin firma, pero la app oficial.
+- Más protección para los archivos de la app, las pruebas de velocidad y capacidad de los discos e Iniciar con Windows.
+
+**Arreglado**
+
+- Las animaciones ya no se pausan porque una app de chat o un navegador fuera el último programa en primer plano.
+- Un archivo de ajustes dañado ya no impide que la app arranque.
+- La gráfica del historial ya no se rompe en bloques al alejar mucho el zoom, y el puntero sigue siendo una flecha normal encima de ella.
+
 ### v2.7.5 - 2026-12-01
 
 **Añadido**
@@ -237,14 +293,6 @@ Windows 10 or 11, 64-bit. Processor and motherboard temperatures need the small 
 **Añadido**
 
 - Envía ideas e informes de problemas directamente desde la app.
-
-### v2.6.0 - 2026-11-30
-
-**Añadido**
-
-- Primera versión: temperaturas con consejos claros, salud de los discos, revisión de unidades USB, espacio en disco e historial.
-- Cuadros por segundo (FPS) del juego que estás jugando.
-- Overlay siempre visible, modo Lite e inglés y español.
 <!-- /changes:es -->
 
 ---
